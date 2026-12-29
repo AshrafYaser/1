@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html manifest="700.manifest">
+<head>
+<!-- EL_TITSH_UI_OBSERVER_V2_BEGIN -->
+<script>
+// Early, read-only observer for browser cache events. Never calls any original
+// callback or any method that installs, updates, swaps, or manipulates cache.
+(function(){
+  'use strict';
+  var cache=null;
+  try{cache=window.applicationCache;}catch(ignore){}
+  if(!cache||!cache.addEventListener)return;
+  var t={percent:null,readySince:null,error:false,notify:null};
+  window.__EL_TITSH_UI_CACHE_OBSERVATION__=t;
+  function signal(){if(typeof t.notify==='function')t.notify();}
+  function reset(){t.percent=null;t.readySince=null;t.error=false;signal();}
+  function listen(name,fn){try{cache.addEventListener(name,fn,false);}catch(ignore){}}
+  listen('checking',reset);listen('downloading',reset);
+  listen('progress',function(e){
+    if(e&&Number(e.total)>0&&isFinite(Number(e.loaded))){
+      var p=Math.round(100*Number(e.loaded)/Number(e.total));
+      if(p>=0&&p<=100)t.percent=p;
+    }
+    t.readySince=null;signal();
+  });
+  listen('cached',signal);listen('updateready',signal);
+  function error(){t.error=true;t.readySince=null;signal();}
+  listen('error',error);listen('obsolete',error);
+})();
+
+</script>
+<!-- EL_TITSH_UI_OBSERVER_V2_END -->
+
+<title>PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- EL_TITSH_V5_CSS_BEGIN -->
+<link rel="stylesheet" href="../ui/theme.css">
+<!-- EL_TITSH_V5_CSS_END -->
+</head>
+<body>
+<script>
+history.replaceState(null,null,'index.html');var histlength=history.length;history.go(-histlength);
+function DLProgress(e){Percent=(Math.round(e.loaded / e.total * 100));window.msgs.innerHTML="Installing Offline Cache: " + Percent + "%";}
+function DisplayCacheProgress(){window.msgs.innerHTML="Cache Installed Successfully ✔";setTimeout(function(){window.msgs.innerHTML="Now Close And Re-Open Your Browser ...";},1500);}
+window.applicationCache.addEventListener("progress",DLProgress,false);
+window.applicationCache.oncached=function(e){DisplayCacheProgress();};
+window.applicationCache.onupdateready=function(e){DisplayCacheProgress();};
+window.applicationCache.onerror=function(e){window.msgs.innerHTML="Error Installing Cache! - Clear and Re-Open Your Browser ...";};
+</script>
+<h1>PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack</h1>
+<hr>
+<br>
+<h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Starting Cache Installation...</h1>
+<h1 style="margin-top: 43px;">Special Thanks to:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc ...</h1>
+
+<!-- EL_TITSH_V5_UI_BEGIN -->
+<script>window.__EL_TITSH_PRESENTATION_CONFIG__={"profile":"sasa","phone":"01001614016","logo":"","goldLogo":"../ui/gold-hen.png"};</script>
+<script src="../ui/theme.js"></script>
+<!-- EL_TITSH_V5_UI_END -->
+</body>
+</html>

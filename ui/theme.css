@@ -1,0 +1,113 @@
+/* Display only: namespace all rules, never modify existing action handlers. */
+html.et-theme {background: radial-gradient(ellipse 65% 14% at 50% 0%,#4d3000 0%,#080808 75%) #080808!important;color:#fff!important;font-family:Tahoma,Arial,sans-serif!important;overflow:auto!important}
+html.et-theme body{background:transparent!important;color:#fff!important;font-family:Tahoma,Arial,sans-serif!important;min-height:100vh!important;height:auto!important;overflow:visible!important;margin:0!important;padding:8px 12px 104px!important;box-sizing:border-box;text-align:center;position:relative}
+.et-theme h1,.et-theme h2{font-family:Tahoma,Arial,sans-serif}
+.et-theme hr {border:0!important;height:2px!important;background:linear-gradient(90deg,transparent,#b78614,#ffeaa7,#b78614,transparent)!important;box-shadow:0 0 8px #fbc44740;margin:12px auto!important;width:90%!important}
+.et-theme .et-header{margin:15px auto 6px!important;line-height:1.45;font-size:25px!important}
+.et-theme .et-brand{height:104px;margin:11px auto 14px;position:relative;text-align:center;max-width:95%;pointer-events:none}
+.et-theme .et-brand .et-halo{position:absolute;width:340px;max-width:92%;height:180px;left:50%;top:50%;margin-left:0;transform:translate(-50%,-50%);background:radial-gradient(ellipse,rgba(230,159,14,.52),rgba(190,114,0,.12) 42%,transparent 68%);animation:et-pulse 4s ease-in-out infinite;-webkit-animation:et-pulse 4s ease-in-out infinite}
+@keyframes et-pulse{0%,100%{opacity:.45;transform:translate(-50%,-50%) scale(.78)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.12)}}
+@-webkit-keyframes et-pulse{0%,100%{opacity:.45;-webkit-transform:translate(-50%,-50%) scale(.78)}50%{opacity:1;-webkit-transform:translate(-50%,-50%) scale(1.12)}}
+.et-theme .et-brand img{position:relative;max-width:90%;width:195px;height:auto;max-height:100%;object-fit:contain;filter:drop-shadow(0 3px 4px #000)}
+.et-theme .et-brand .et-sasa{position:relative;display:block;color:#dce1e7;font:900 70px/.92 Arial,sans-serif;font-style:italic;text-shadow:0 2px #a8aeb8,0 4px #777f89,0 7px #30363c,0 9px 8px #000}
+.et-theme .et-brand.et-sasa-brand img{width:120px;margin-top:8px;max-height:48px}
+.et-theme .et-original-credit{display:none!important}
+.et-theme .et-footer{color:#eee;text-align:center;position:absolute;left:0;right:0;bottom:15px;line-height:1.65;direction:rtl;font-size:20px;pointer-events:none}
+.et-theme .et-footer .et-phone{font:bold 24px/1.4 Arial,sans-serif;direction:ltr;color:#ffe29a}
+.et-theme .et-footer .et-prayer{font-weight:500}
+.et-theme .et-localized{font-size:0!important;direction:rtl}
+.et-theme .et-localized > *{display:none!important}
+.et-theme .et-localized:after{content:attr(data-et-display);font-size:22px;font-family:Tahoma,Arial,sans-serif;line-height:1.45;white-space:pre-wrap;unicode-bidi:embed}
+.et-theme .et-header.et-localized:after{font-size:25px}
+.et-theme button.et-localized:after{font-size:17px;font-weight:bold}
+.et-theme button.btn{min-height:44px;height:auto!important;box-sizing:border-box;padding:9px 10px!important;background:#17130e!important;color:#f5f2e8!important;border:1px solid #806538!important;border-radius:8px!important;transition:background .2s,border-color .2s,box-shadow .2s,transform .2s;white-space:normal!important;max-width:95vw}
+.et-theme button.btn:hover,.et-theme button.btn:focus{background:#35260b!important;color:#ffdd63!important;border-color:#ffcf49!important;box-shadow:0 0 15px #f2ac0050;transform:scale(1.045);outline:0}
+.et-theme .et-status{font-size:0!important;max-width:92%;margin:30px auto!important;min-height:42px;line-height:1.5}
+.et-theme .et-status.et-localized:after{font-size:27px}
+.et-theme .et-status:not(.et-localized){font-size:27px!important}
+.et-theme.et-single body{min-height:100vh!important;box-sizing:border-box;padding-bottom:120px!important}
+.et-theme.et-single .et-brand{height:clamp(110px,24vh,220px);height:22vh;margin:8vh auto 3vh}
+.et-theme.et-single .et-brand img{width:290px;max-height:100%;max-width:55vw}
+.et-theme.et-single .et-brand .et-halo{width:65vw;height:36vh;max-width:600px}
+.et-theme.et-single .et-brand.et-sasa-brand .et-sasa{font-size:12vh}
+.et-theme.et-single .et-brand.et-sasa-brand img{width:180px;max-height:9vh}
+.et-theme.et-single body>br{display:none}
+.et-theme.et-single .et-status{margin:4vh auto 2vh!important}
+.et-theme .et-progress{width:42%;max-width:520px;min-width:180px;height:10px;border-radius:8px;margin:15px auto 20px;background:#242424;box-shadow:inset 0 0 4px #000;direction:ltr;display:none;overflow:hidden}
+.et-theme .et-progress>span{display:block;background:#ffe047;height:100%;width:0%;border-radius:8px;box-shadow:0 0 10px #ffc400;transition:width .12s linear}
+.et-theme .et-error .et-halo,.et-theme.et-error .et-brand .et-halo{background:radial-gradient(ellipse,rgba(240,30,30,.7),transparent 68%)!important}
+.et-theme.et-error .et-status{color:#ff7770}
+.et-theme .et-close{position:relative;display:table;padding:12px 22px;border:2px solid transparent;border-radius:10px}
+.et-theme .et-frame-svg{position:absolute;display:block!important;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;filter:drop-shadow(0 0 5px #ffb30088)}
+.et-theme .et-frame-svg rect{fill:none;stroke:#ffd24c;stroke-width:2.5;transition:stroke-dashoffset 1.05s linear;-webkit-transition:stroke-dashoffset 1.05s linear}
+.et-theme .et-particle{position:absolute;display:block!important;width:4px;height:4px;border-radius:50%;background:#ffe28a;box-shadow:0 0 8px #ffb700;pointer-events:none;z-index:8;transition:transform .75s ease-out,opacity .75s ease-out}
+@media(max-height:650px){.et-theme.et-single .et-brand{margin:5vh auto 2vh}.et-theme .et-status.et-localized:after{font-size:23px}.et-theme .et-footer{font-size:17px}.et-theme .et-footer .et-phone{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.et-theme .et-brand .et-halo,.et-theme .et-close{animation:none!important;-webkit-animation:none!important}.et-theme .et-particle{display:none!important}}
+
+/* The original multi-version page uses #msgs::after for its old logo.
+   Reset that decorative pseudo-element so only the new branding is shown. */
+html.et-theme #msgs::after{content:none!important;position:static!important;background:none!important;width:auto!important;height:auto!important;inset:auto!important;margin:0!important;z-index:auto!important;pointer-events:none!important}
+html.et-theme #msgs.et-localized::after{content:attr(data-et-display)!important;display:inline!important}
+html.et-theme #msgs.et-status::after{font-size:27px!important}
+html.et-theme #msgs.et-header::after{font-size:25px!important}
+html.et-theme .et-main-grid{max-width:1080px;width:87%;margin:20px auto 12px;direction:ltr;font-size:0;text-align:center}
+html.et-theme .et-main-grid>button,html.et-theme .et-main-grid>a{box-sizing:border-box;display:inline-block;width:30%!important;margin:0.9% 1%;vertical-align:middle}
+html.et-theme .et-main-grid>button,html.et-theme .et-main-grid>a{margin:.9% 1%;vertical-align:middle}
+html.et-theme .et-main-grid>button,html.et-theme .et-main-grid>a>button{min-height:58px!important;height:58px!important}
+html.et-theme .et-main-grid>a>button{width:100%!important;margin:0!important}
+html.et-theme .et-main-grid button.et-localized:after{font-size:clamp(16px,1.5vw,22px);font-size:20px}
+html.et-theme .et-main-root .et-brand{height:122px;margin:15px auto 10px}
+html.et-theme .et-main-root .et-brand img{width:230px}
+html.et-theme .et-main-root #menu>.btn-onln{margin:15px auto!important;width:310px!important}
+html.et-theme .et-main-root .et-footer{bottom:18px}
+@media(max-width:750px){html.et-theme .et-main-grid{width:96%}html.et-theme .et-main-grid>button,html.et-theme .et-main-grid>a{width:46%!important}html.et-theme .et-main-grid button.et-localized:after{font-size:15px}}
+
+/* Match the approved compact, centred logo and status composition. */
+html.et-theme .et-brand{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center}
+html.et-theme .et-brand.et-sasa-brand{-webkit-flex-direction:column;flex-direction:column}
+html.et-theme .et-main-root .et-brand img{width:12.4vw;min-width:120px;max-width:215px}
+@media(min-width:760px) and (min-height:480px){
+ html.et-theme.et-single body{min-height:100vh!important}
+ html.et-theme.et-single .et-brand{position:absolute;top:43%;left:0;right:0;margin:0 auto!important;height:24vh;transform:translateY(-50%)}
+ html.et-theme.et-single .et-brand:not(.et-sasa-brand) img{width:17.3vw;max-width:300px;min-width:155px}
+ html.et-theme.et-single .et-brand.et-sasa-brand img{width:11.8vw;max-width:180px}
+ html.et-theme.et-single .et-status{position:absolute;top:66%;left:0;right:0;max-width:88%;margin:0 auto!important;width:auto}
+ html.et-theme.et-single .et-status.et-close{width:fit-content;max-width:90%;min-width:300px}
+ html.et-theme.et-single .et-progress{position:absolute;top:76%;left:0;right:0;margin:0 auto!important}
+}
+
+/* Runtime status is displayed separately. The original message still belongs
+   to the original application and is never reused as an animation container. */
+html.et-theme .et-cache-source{position:absolute!important;left:-10000px!important;right:auto!important;top:auto!important;width:1px!important;height:1px!important;margin:0!important;padding:0!important;clip:rect(0,0,0,0)!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important}
+html.et-theme .et-cache-view{direction:rtl;line-height:1.65!important;white-space:normal;overflow:visible;font-size:27px!important;text-align:center}
+html.et-theme .et-cache-message{display:inline}
+html.et-theme .et-cache-number{direction:ltr;unicode-bidi:embed;display:inline-block;margin-right:.48em;color:#ffdf54;font-weight:bold;font-variant-numeric:tabular-nums;white-space:nowrap}
+html.et-theme .et-cache-view[data-et-cache-stage="verify"]{color:#ffdf95}
+html.et-theme .et-cache-view[data-et-cache-stage="error"]{color:#ff7770}
+html.et-theme .et-cache-view[data-et-cache-stage="cache-success"]{color:#68e49a}
+html.et-theme .et-cache-view.et-close{color:#fff;display:table!important}
+html.et-theme .et-cache-view .et-frame-svg{display:block!important}
+html.et-theme .et-cache-view .et-particle{display:block!important}
+@media(max-width:700px){html.et-theme .et-cache-view{font-size:21px!important}}
+
+/* SUCCESS: physical right-to-left flex ordering, like the approved preview.
+   The source text is still untouched. The visual check is a CSS box. */
+html.et-theme .et-status.et-localized[data-et-status-state="success"],
+html.et-theme .et-status.et-localized[data-et-status-state="already"],
+html.et-theme .et-cache-view[data-et-cache-stage="cache-success"]{
+ direction:rtl!important;display:-webkit-flex!important;display:flex!important;
+ -webkit-flex-direction:row;flex-direction:row;
+ -webkit-align-items:center;align-items:center;
+ -webkit-justify-content:center;justify-content:center;
+}
+html.et-theme .et-status.et-localized[data-et-status-state="success"]::before,
+html.et-theme .et-status.et-localized[data-et-status-state="already"]::before,
+html.et-theme .et-cache-view[data-et-cache-stage="cache-success"]::before{
+ content:"";display:block;-webkit-flex:0 0 auto;flex:0 0 auto;
+ width:7px;height:15px;margin:0 0 0 12px;
+ border:solid #4ade80;border-width:0 3px 3px 0;transform:rotate(45deg);
+}
+html.et-theme .et-status.et-localized[data-et-status-state="success"]::after,
+html.et-theme .et-status.et-localized[data-et-status-state="already"]::after{
+ direction:rtl;unicode-bidi:embed;min-width:0;text-align:center;
+}

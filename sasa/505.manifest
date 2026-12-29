@@ -1,0 +1,22 @@
+CACHE MANIFEST 
+
+CACHE: 
+GoldHEN.svg
+style.css
+goldhen_2.4b19.3.bin
+index.html
+505\exploit.js
+
+NETWORK: 
+* 
+
+# EL_Titsh presentation revision 2
+
+# EL_Titsh lightweight presentation revision 5
+CACHE:
+../ui/theme.css
+../ui/theme.js
+../ui/gold-hen.png
+../ui/status-only.js
+
+# EL_Titsh presentation revision 7 (RTL success indicator)

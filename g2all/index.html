@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- EL_TITSH_V5_CSS_BEGIN -->
+<link rel="stylesheet" href="../ui/theme.css">
+<!-- EL_TITSH_V5_CSS_END -->
+<style>html.et-theme .et-footer .et-phone::before{content:"\00062f\000645\00064a\000627\000637\000020\000627\000644\000642\00062f\00064a\000645\000629\000020\000634\000627\000631\000639\000020\000635\000644\000627\00062d\000020\000627\000644\00062f\00064a\000646\000020\00062e\000644\000641\000020\000645\000633\00062c\00062f\000020\000639\000645\000631\000020\000627\000644\000645\000648\000635\000644\00064a";display:block;direction:rtl;unicode-bidi:embed;text-align:center;font-family:Tahoma,Arial,sans-serif;font-size:18px;font-weight:500;line-height:1.5;color:#fff;margin-bottom:3px}</style>
+</head>
+<body>
+<script>
+var uaFull = navigator.userAgent;
+var match = uaFull.match(/PlayStation 4[ /]([\d.]+)/i);
+var isPS4 = match !== null;
+var fwVersion = isPS4 ? match[1] : "Unknown";
+var fwNum = parseFloat(fwVersion);
+
+function onScriptError() {
+    msgs.innerHTML = "Content not Found! - Clear Browser Data and Re-Install Cache ...";
+}
+
+if (!isPS4) {
+    document.addEventListener("DOMContentLoaded", () => {
+        msgs.innerHTML = "Only for PS4 with Firmware 5.05 and 7.00 to 14.02";
+    });
+} else {
+    if (window.applicationCache.status == '0') {
+        if (fwNum == 5.05 || fwNum == 5.07) {
+            window.location.replace("cache505.html");
+        } else if (fwNum >= 7.00 && fwNum <= 8.52) {
+            window.location.replace("cache700.html");
+        } else if (fwNum >= 9.00 && fwNum <= 14.02) {
+            window.location.replace("cachewobkot.html");
+        } else {
+            document.addEventListener("DOMContentLoaded", () => {
+                msgs.innerHTML = 'Unsupported Firmware: <span style="color: red;">' + fwVersion + '</span>';
+            });
+        }
+    } else {
+        if (fwNum == 5.05 || fwNum == 5.07) {
+            var script = document.createElement('script');
+            script.src = "505/exploit.js";
+            script.onerror = onScriptError;
+            document.head.appendChild(script);
+        }
+        else if (fwNum >= 7.00 && fwNum <= 8.52) {
+            var script = document.createElement('script');
+            script.type = 'module';
+            script.src = "700/alert.js";
+            script.onerror = onScriptError;
+            document.head.appendChild(script);
+        }
+        else if (fwNum >= 9.00 && fwNum <= 14.02) {
+            var script = document.createElement('script');
+            script.src = "wobkot/main.js";
+            script.onerror = onScriptError;
+            script.onload = function () {
+                setTimeout(function () {
+                    main();
+                }, 100);
+            };
+            document.head.appendChild(script);
+        }
+    }
+}
+</script>
+<h1>PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack</h1>
+<hr>
+<br>
+<h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Loading GoldHEN v2.4b19.3... Please Wait</h1>
+<h1 style="margin-top: 43px;">Special Thanks to:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc ...</h1>
+<script>
+</script>
+
+<!-- EL_TITSH_V5_UI_BEGIN -->
+<script>window.__EL_TITSH_PRESENTATION_CONFIG__={"profile":"touch","phone":"01015573160","logo":"../ui/el-touch.png","goldLogo":""};</script>
+<script src="../ui/status-only.js"></script>
+<!-- EL_TITSH_V5_UI_END -->
+</body>
+</html>
