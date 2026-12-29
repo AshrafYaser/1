@@ -48,3 +48,7 @@ CACHE:
 # EL_Titsh presentation revision 7 (RTL success indicator)
 
 # UI controlled text-only variation (original SaSa media)
+
+# UI silver lettering test
+CACHE:
+../ui/el-touch-silver.png
