@@ -23,9 +23,7 @@ NETWORK:
 CACHE:
 ../ui/theme.css
 ../ui/theme.js
-../ui/el-touch.png
+../ui/gold-hen.png
 ../ui/status-only.js
 
 # EL_Titsh presentation revision 7 (RTL success indicator)
-
-# EL_Titsh UI image revision 8
