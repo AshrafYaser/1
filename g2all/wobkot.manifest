@@ -23,13 +23,13 @@ NETWORK:
 CACHE:
 ../ui/theme.css
 ../ui/theme.js
-../ui/el-touch.png
+../ui/gold-hen.png
 ../ui/status-only.js
 
 # EL_Titsh presentation revision 7 (RTL success indicator)
 
-# EL_Titsh UI image revision 8
+# UI controlled text-only variation (original SaSa media)
 
-# EL_Titsh footer address revision 9
-
-# EL_Titsh footer spacing revision 10
+# UI silver lettering confirmed - final brand footer
+CACHE:
+../ui/el-touch-silver.png
